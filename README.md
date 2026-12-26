@@ -37,3 +37,6 @@ Two services are used:
 No API key is required for the free non-commercial API.
 
 Sample Output
+
+<img width="373" height="521" alt="Screenshot 2026-12-26 at 11 29 19 PM" src="https://github.com/user-attachments/assets/21a5a61a-937f-4e47-9828-18ec88c48e1a" />
+
